@@ -1,28 +1,14 @@
-# Horror House Pack License
+# Horror House Pack — CC0 1.0 Universal
 
-**Copyright © 2026 Mati**
+**Creator:** Mati  
+**Public domain dedication:** Creative Commons Zero v1.0 Universal (CC0 1.0)
 
-The original assets in the **Horror House Pack** are licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license.
+To the extent that I hold copyright and related rights in the original assets included in the **Horror House Pack**, I, **Mati**, dedicate those assets to the public domain under **CC0 1.0 Universal**.
 
-You may share, copy, redistribute, remix, transform, and build upon these assets for any purpose, including commercial projects, provided you comply with the license terms.
+You may copy, modify, use, distribute, and build upon these assets for any purpose, including commercial purposes, **without asking permission or giving credit**.
 
-## Attribution requirements
+**Official CC0 legal code:** https://creativecommons.org/publicdomain/zero/1.0/legalcode
 
-When sharing or using these assets, you must:
+**CC0 summary:** https://creativecommons.org/publicdomain/zero/1.0/
 
-- Give appropriate credit to **Mati**.
-- Include a link to the license: https://creativecommons.org/licenses/by/4.0/
-- Indicate if you made changes.
-- Not imply that the creator endorses you or your use.
-
-You may satisfy these requirements in any reasonable manner appropriate to your project.
-
-## Full license
-
-The full legally binding license is available here:
-
-https://creativecommons.org/licenses/by/4.0/legalcode
-
-This file identifies the license applying to the pack. The full license terms at the link above govern its use, including its disclaimers of warranties.
-
-**Note:** This license applies only to assets for which Mati holds the necessary rights. Any third-party content remains subject to its own license.
+This dedication applies only to rights I am legally able to waive. It does not waive rights belonging to third parties or rights that CC0 does not cover. The assets are provided without warranties, as described in CC0.
